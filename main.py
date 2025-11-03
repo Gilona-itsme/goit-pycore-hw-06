@@ -22,7 +22,7 @@ book.add_record(john_record)
 
 # Creating and adding a new record for Jane
 jane_record = Record("Jane")
-jane_record.add_phone("9876543")
+jane_record.add_phone("9876543210")
 book.add_record(jane_record)
 
 # Printing all records in the book
